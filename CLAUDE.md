@@ -57,8 +57,9 @@ describe how to use it. This file stays at the root because Claude Code only rea
 `.claude/settings.json` turns off Claude Code's built-in attribution on purpose: `commit` and `pr` are `""` and
 `sessionUrl` is `false`. Settings strings cannot hold placeholders, so the rule lives here. Do not change these values.
 
-End every commit message and pull request description with one line, `Co-authored by Claude <Model> <Version>`, naming
-the model that made the change (for example, `Co-authored by Claude Opus 5.5`). Put a blank line before it.
+End every commit message with one line, `Co-authored by Claude <Model> <Version> <noreply@anthropic.com>`, naming the
+model that made the change (for example, `Co-authored by Claude Opus 5.5 <noreply@anthropic.com>`). End every pull
+request description with the same line without the email. Put a blank line before it.
 
 Do not add `Co-Authored-By` trailers, `Claude-Session` lines, session links, attribution header comments, or "Generated
 with Claude Code" footers to commits, pull requests, or comments. GitHub tooling may append a footer: after creating or
