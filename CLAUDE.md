@@ -44,12 +44,10 @@ describe how to use it. This file stays at the root because Claude Code only rea
 
 ## Commits and pull requests
 
-- Follow [CONTRIBUTING.md](CONTRIBUTING.md) for type, subject, body, and footer rules.
+- Follow [CONTRIBUTING.md](CONTRIBUTING.md) for type, subject, body, footer, and line-length rules.
 - Scope: `CONTRIBUTING.md` is the standard template and describes `src/` scopes. This repository has no `src/`. Here the
   scope is the folder directly under `docs/` (`docs/git/**` is `git`), or `skills` for `.claude/skills/**`. Omit the
   scope for repository-wide files.
-- Header: prefer 80 characters or fewer; must not exceed 100.
-- Body and footer: wrap at 120 characters.
 - Work on a branch and open a pull request. Never push to `main`.
 - Before committing, check that every relative link in changed files resolves and that changed Markdown lines are at
   most 120 characters.
