@@ -1,7 +1,7 @@
 # dev-workflow
 
 Practical guides for the core developer workflow: setting up a development environment, using Git and GitHub, and
-managing dependencies. The guides are written for developers on junior teams and apply to any codebase.
+managing dependencies. The guides are written for contributors with limited experience and apply to any codebase.
 
 ## Assumptions
 
