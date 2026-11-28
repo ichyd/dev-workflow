@@ -26,10 +26,8 @@ Read the sections in order. Each later section assumes a working dev container.
 | Path | Contents |
 | --- | --- |
 | `docs/` | The guides, one folder per section |
-| `.claude/skills/` | Claude Code skills for interviewing authors and writing workflow docs |
 | `CONTRIBUTING.md` | Commit message convention |
 
 ## Contributing
 
-Follow the commit convention in [CONTRIBUTING.md](CONTRIBUTING.md). To plan a new guide with Claude Code, use the
-`doc-interview` skill.
+Follow the commit convention in [CONTRIBUTING.md](CONTRIBUTING.md).

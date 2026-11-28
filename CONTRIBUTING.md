@@ -23,8 +23,8 @@ optional **footer**:
 ```
 
 - The **header** is mandatory. The **scope** is optional.
-- Keep the header at **100 characters or fewer**.
-- Wrap the body and footer at 100 characters.
+- Keep the header at **80 characters or fewer** where possible; it must not exceed **100 characters**.
+- Wrap the body and footer at 120 characters.
 
 ## Type
 
