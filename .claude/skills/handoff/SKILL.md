@@ -29,7 +29,7 @@ Collect these before writing. Run the commands; do not reconstruct their output 
 2. **Repo state** — `git status`, `git branch --show-current`, `git log --oneline -5`, and unpushed commits
    (`git log @{u}..` when an upstream exists).
 3. **Work items** — Open PRs, issues, and CI status tied to this work.
-4. **Briefs and docs** — Any `docs/briefs/*.md` and docs written or changed for this work.
+4. **Related files** — Any brief, spec, or plan for this work, and files written or changed for it.
 5. **Decisions** — Choices made, the alternatives rejected, and the reason.
 6. **Constraints** — Rules the user set in this session (naming, commit format, approvals, things not to touch).
 7. **Open questions** — Unresolved items, with the owner if known.
@@ -37,7 +37,10 @@ Collect these before writing. Run the commands; do not reconstruct their output 
 
 ## Output
 
-Write the note to `docs/handoffs/<kebab-slug>.md`, using the same slug as the related brief when one exists:
+Write the note to `<handoff-dir>/<kebab-slug>.md`. Use the handoff directory named in the repo's `CLAUDE.md`; if none is
+named, use `.claude/handoffs/`. Reuse the slug of the related brief when one exists.
+
+Commit the note on the work branch so the next session can read it from any machine. Delete it before the work merges.
 
 ```markdown
 # Handoff: <work name>
@@ -72,7 +75,7 @@ Write the note to `docs/handoffs/<kebab-slug>.md`, using the same slug as the re
 
 ## Relevant files
 - `<path>` — <why it matters>
-- Brief: `docs/briefs/<slug>.md`
+- <brief or plan, if any>: `<path>`
 ```
 
 Then give the user the note's path and the first next step.
