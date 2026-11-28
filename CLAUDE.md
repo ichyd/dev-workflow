@@ -12,7 +12,7 @@ readers; they are not agent context and must not contain team- or repository-spe
 | `.claude/skills/<name>/SKILL.md` | Claude Code skills. |
 | `.claude/briefs/` | Briefs written by `doc-interview`. Created on first use. |
 | `.claude/handoffs/` | The handoff directory for `handoff` notes. Created on first use. |
-| `.claude/settings.json` | Project settings, including the attribution text. |
+| `.claude/settings.json` | Project settings. Turns off Claude Code's built-in attribution. |
 | `CONTRIBUTING.md` | Commit message convention. |
 
 Keep Claude separate from the core of the repository. Every Claude-specific file (skills, settings, briefs, handoff
@@ -56,10 +56,12 @@ describe how to use it. This file stays at the root because Claude Code only rea
 
 ## Attribution
 
-`.claude/settings.json` sets the only allowed attribution: `Co-authored by Claude Opus 5.5` at the end of commits and
-pull request descriptions, with no session link. Claude Code adds it; do not add a second copy.
+`.claude/settings.json` turns off Claude Code's built-in attribution on purpose: `commit` and `pr` are `""` and
+`sessionUrl` is `false`. Settings strings cannot hold placeholders, so the rule lives here. Do not change these values.
+
+End every commit message and pull request description with one line, `Co-authored by Claude <Model> <Version>`, naming
+the model that made the change (for example, `Co-authored by Claude Opus 5.5`). Put a blank line before it.
 
 Do not add `Co-Authored-By` trailers, `Claude-Session` lines, session links, attribution header comments, or "Generated
 with Claude Code" footers to commits, pull requests, or comments. GitHub tooling may append a footer: after creating or
-editing a pull request or comment, read it back and remove any footer. Change the attribution text only in
-`settings.json`, and only when the model changes.
+editing a pull request or comment, read it back and remove any footer.
