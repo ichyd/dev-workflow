@@ -45,8 +45,8 @@ fix(auth): reject tokens without an expiry claim
 Tokens without `exp` were treated as non-expiring.
 ```
 
-- Subject: imperative mood ("add", not "added"), no period, under 100 characters.
-- Body: explain why. The diff already shows what.
+- Subject: imperative mood ("add", not "added"), no period, 80 characters or fewer (100 at most).
+- Body: explain why. The diff already shows what. Wrap at 120 characters.
 
 ## Keep commits small
 
