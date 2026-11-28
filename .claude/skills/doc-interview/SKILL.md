@@ -27,7 +27,7 @@ Gather enough context to write a workflow doc that both humans and AI agents can
 
 ## Output
 
-Write the brief to `docs/briefs/<kebab-slug>.md`:
+Write the brief to `.claude/briefs/<kebab-slug>.md`:
 
 ```markdown
 # Brief: <workflow name>
